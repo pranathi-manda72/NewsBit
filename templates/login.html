@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - News Summariser</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #6B73FF, #9a9cbd);
+    }
+
+    .login-wrapper {
+      display: flex;
+      background: #6c1f90;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      overflow: hidden;
+      width: 800px;
+      max-width: 90%;
+    }
+
+    .login-left {
+      flex: 1;
+      padding: 60px 40px;
+    }
+
+    .login-left h2 {
+      color: #e1ecee;
+      margin-bottom: 40px;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .login-left form input {
+      width: 100%;
+      padding: 15px 20px;
+      margin: 15px 0;
+      border-radius: 50px;
+      border: 1px solid #ccc;
+      outline: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .login-left form input:focus {
+      border-color: #e87eec;
+      box-shadow: 0 0 10px rgba(255,75,43,0.3);
+    }
+
+    .login-left form button {
+      width: 100%;
+      padding: 15px;
+      border-radius: 50px;
+      border: none;
+      background: #1f9dc7;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .login-left form button:hover {
+      background: #FF3A1A;
+    }
+
+    .login-right {
+      flex: 1;
+      background: url('static/images/login-illustration.png') center/cover no-repeat;
+    }
+
+    @media(max-width: 768px){
+      .login-wrapper { flex-direction: column; }
+      .login-right { height: 200px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="login-wrapper">
+    <div class="login-left">
+      <h3>Smart News, Smart You!!</h3 text-align:center>
+      <h2>Login to ByteNews</h2>
+      <form action="/do_login" method="post">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <div class="login-right"></div>
+  </div>
+</body>
+</html>
